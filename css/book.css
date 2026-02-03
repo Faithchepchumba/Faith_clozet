@@ -1,0 +1,33 @@
+.book {
+    background-image: url("../images/istockphoto-2161846467-612x612.jpg");
+    margin-top: 20px;
+}
+.fant {
+    background-color: palevioletred
+}
+h5 {
+    text-decoration:underline;
+}
+h2  {
+    text-decoration:underline dotted;
+    background-color: blue;
+}
+#foot {
+    background-color: plum;
+}
+#list {
+    text-align: center;
+}
+.hist {
+    background-color: burlywood
+}
+.ref {
+    background-color: cadetblue
+}
+.jour {
+    background-color: gray
+}
+.nav-link:hover {
+    background-color: red;
+    transition: 3s;
+}
